@@ -160,3 +160,4 @@ D:\.NET\KTXBuild\GUI_QLKTX.deps.json
 D:\.NET\KTXBuild\GUI_QLKTX.runtimeconfig.json
 D:\.NET\KTXBuild\GUI_QLKTX.dll
 D:\.NET\KTXBuild\GUI_QLKTX.pdb
+D:\Quản lý KTX\GUI_QLKTX\obj\Debug\net10.0-windows\GUI_QLKTX.sourcelink.json

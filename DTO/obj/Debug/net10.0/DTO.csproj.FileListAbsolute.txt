@@ -44,3 +44,4 @@ C:\Users\ASUS\AppData\Local\Temp\KtxRoomDuplicateBuild\DTO.pdb
 D:\.NET\KTXBuild\DTO.deps.json
 D:\.NET\KTXBuild\DTO.dll
 D:\.NET\KTXBuild\DTO.pdb
+D:\Quản lý KTX\DTO\obj\Debug\net10.0\DTO.sourcelink.json

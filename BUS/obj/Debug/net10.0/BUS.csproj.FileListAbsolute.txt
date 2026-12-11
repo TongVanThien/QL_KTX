@@ -56,3 +56,4 @@ C:\Users\ASUS\AppData\Local\Temp\KtxRoomDuplicateBuild\BUS.pdb
 D:\.NET\KTXBuild\BUS.deps.json
 D:\.NET\KTXBuild\BUS.dll
 D:\.NET\KTXBuild\BUS.pdb
+D:\Quản lý KTX\BUS\obj\Debug\net10.0\BUS.sourcelink.json
