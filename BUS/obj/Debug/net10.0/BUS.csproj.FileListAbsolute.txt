@@ -1,0 +1,58 @@
+D:\.NET\BUS\bin\Debug\net10.0\BUS.deps.json
+D:\.NET\BUS\bin\Debug\net10.0\BUS.dll
+D:\.NET\BUS\bin\Debug\net10.0\BUS.pdb
+D:\.NET\BUS\bin\Debug\net10.0\DAL.dll
+D:\.NET\BUS\bin\Debug\net10.0\DTO.dll
+D:\.NET\BUS\bin\Debug\net10.0\DAL.pdb
+D:\.NET\BUS\bin\Debug\net10.0\DTO.pdb
+D:\.NET\BUS\obj\Debug\net10.0\BUS.csproj.AssemblyReference.cache
+D:\.NET\BUS\obj\Debug\net10.0\BUS.GeneratedMSBuildEditorConfig.editorconfig
+D:\.NET\BUS\obj\Debug\net10.0\BUS.AssemblyInfoInputs.cache
+D:\.NET\BUS\obj\Debug\net10.0\BUS.AssemblyInfo.cs
+D:\.NET\BUS\obj\Debug\net10.0\BUS.csproj.CoreCompileInputs.cache
+D:\.NET\BUS\obj\Debug\net10.0\BUS.csproj.Up2Date
+D:\.NET\BUS\obj\Debug\net10.0\BUS.dll
+D:\.NET\BUS\obj\Debug\net10.0\refint\BUS.dll
+D:\.NET\BUS\obj\Debug\net10.0\BUS.pdb
+D:\.NET\BUS\obj\Debug\net10.0\ref\BUS.dll
+D:\.NET\build-check\BUS.deps.json
+D:\.NET\build-check\BUS.dll
+D:\.NET\build-check\BUS.pdb
+D:\Quản lý KTX\BUS\bin\Debug\net10.0\BUS.deps.json
+D:\Quản lý KTX\BUS\bin\Debug\net10.0\BUS.dll
+D:\Quản lý KTX\BUS\bin\Debug\net10.0\BUS.pdb
+D:\Quản lý KTX\BUS\bin\Debug\net10.0\DAL.dll
+D:\Quản lý KTX\BUS\bin\Debug\net10.0\DTO.dll
+D:\Quản lý KTX\BUS\bin\Debug\net10.0\DAL.pdb
+D:\Quản lý KTX\BUS\bin\Debug\net10.0\DTO.pdb
+D:\Quản lý KTX\BUS\obj\Debug\net10.0\BUS.csproj.AssemblyReference.cache
+D:\Quản lý KTX\BUS\obj\Debug\net10.0\BUS.GeneratedMSBuildEditorConfig.editorconfig
+D:\Quản lý KTX\BUS\obj\Debug\net10.0\BUS.AssemblyInfoInputs.cache
+D:\Quản lý KTX\BUS\obj\Debug\net10.0\BUS.AssemblyInfo.cs
+D:\Quản lý KTX\BUS\obj\Debug\net10.0\BUS.csproj.CoreCompileInputs.cache
+D:\Quản lý KTX\BUS\obj\Debug\net10.0\BUS.csproj.Up2Date
+D:\Quản lý KTX\BUS\obj\Debug\net10.0\BUS.dll
+D:\Quản lý KTX\BUS\obj\Debug\net10.0\refint\BUS.dll
+D:\Quản lý KTX\BUS\obj\Debug\net10.0\BUS.pdb
+D:\Quản lý KTX\BUS\obj\Debug\net10.0\ref\BUS.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxPriceBuild\BUS.deps.json
+C:\Users\ASUS\AppData\Local\Temp\KtxPriceBuild\BUS.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxPriceBuild\BUS.pdb
+C:\Users\ASUS\AppData\Local\Temp\KtxInvoiceBuild\BUS.deps.json
+C:\Users\ASUS\AppData\Local\Temp\KtxInvoiceBuild\BUS.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxInvoiceBuild\BUS.pdb
+C:\Users\ASUS\AppData\Local\Temp\KtxInvoiceLayoutBuild\BUS.deps.json
+C:\Users\ASUS\AppData\Local\Temp\KtxInvoiceLayoutBuild\BUS.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxInvoiceLayoutBuild\BUS.pdb
+C:\Users\ASUS\AppData\Local\Temp\KtxRegistrationLayoutBuild\BUS.deps.json
+C:\Users\ASUS\AppData\Local\Temp\KtxRegistrationLayoutBuild\BUS.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxRegistrationLayoutBuild\BUS.pdb
+C:\Users\ASUS\AppData\Local\Temp\KtxStudentDuplicateBuild\BUS.deps.json
+C:\Users\ASUS\AppData\Local\Temp\KtxStudentDuplicateBuild\BUS.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxStudentDuplicateBuild\BUS.pdb
+C:\Users\ASUS\AppData\Local\Temp\KtxRoomDuplicateBuild\BUS.deps.json
+C:\Users\ASUS\AppData\Local\Temp\KtxRoomDuplicateBuild\BUS.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxRoomDuplicateBuild\BUS.pdb
+D:\.NET\KTXBuild\BUS.deps.json
+D:\.NET\KTXBuild\BUS.dll
+D:\.NET\KTXBuild\BUS.pdb

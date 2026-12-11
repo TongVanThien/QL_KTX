@@ -1,0 +1,46 @@
+D:\.NET\DTO\bin\Debug\net10.0\DTO.deps.json
+D:\.NET\DTO\bin\Debug\net10.0\DTO.dll
+D:\.NET\DTO\bin\Debug\net10.0\DTO.pdb
+D:\.NET\DTO\obj\Debug\net10.0\DTO.GeneratedMSBuildEditorConfig.editorconfig
+D:\.NET\DTO\obj\Debug\net10.0\DTO.AssemblyInfoInputs.cache
+D:\.NET\DTO\obj\Debug\net10.0\DTO.AssemblyInfo.cs
+D:\.NET\DTO\obj\Debug\net10.0\DTO.csproj.CoreCompileInputs.cache
+D:\.NET\DTO\obj\Debug\net10.0\DTO.dll
+D:\.NET\DTO\obj\Debug\net10.0\refint\DTO.dll
+D:\.NET\DTO\obj\Debug\net10.0\DTO.pdb
+D:\.NET\DTO\obj\Debug\net10.0\ref\DTO.dll
+D:\.NET\build-check\DTO.deps.json
+D:\.NET\build-check\DTO.dll
+D:\.NET\build-check\DTO.pdb
+D:\Quản lý KTX\DTO\bin\Debug\net10.0\DTO.deps.json
+D:\Quản lý KTX\DTO\bin\Debug\net10.0\DTO.dll
+D:\Quản lý KTX\DTO\bin\Debug\net10.0\DTO.pdb
+D:\Quản lý KTX\DTO\obj\Debug\net10.0\DTO.GeneratedMSBuildEditorConfig.editorconfig
+D:\Quản lý KTX\DTO\obj\Debug\net10.0\DTO.AssemblyInfoInputs.cache
+D:\Quản lý KTX\DTO\obj\Debug\net10.0\DTO.AssemblyInfo.cs
+D:\Quản lý KTX\DTO\obj\Debug\net10.0\DTO.csproj.CoreCompileInputs.cache
+D:\Quản lý KTX\DTO\obj\Debug\net10.0\DTO.dll
+D:\Quản lý KTX\DTO\obj\Debug\net10.0\refint\DTO.dll
+D:\Quản lý KTX\DTO\obj\Debug\net10.0\DTO.pdb
+D:\Quản lý KTX\DTO\obj\Debug\net10.0\ref\DTO.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxPriceBuild\DTO.deps.json
+C:\Users\ASUS\AppData\Local\Temp\KtxPriceBuild\DTO.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxPriceBuild\DTO.pdb
+C:\Users\ASUS\AppData\Local\Temp\KtxInvoiceBuild\DTO.deps.json
+C:\Users\ASUS\AppData\Local\Temp\KtxInvoiceBuild\DTO.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxInvoiceBuild\DTO.pdb
+C:\Users\ASUS\AppData\Local\Temp\KtxInvoiceLayoutBuild\DTO.deps.json
+C:\Users\ASUS\AppData\Local\Temp\KtxInvoiceLayoutBuild\DTO.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxInvoiceLayoutBuild\DTO.pdb
+C:\Users\ASUS\AppData\Local\Temp\KtxRegistrationLayoutBuild\DTO.deps.json
+C:\Users\ASUS\AppData\Local\Temp\KtxRegistrationLayoutBuild\DTO.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxRegistrationLayoutBuild\DTO.pdb
+C:\Users\ASUS\AppData\Local\Temp\KtxStudentDuplicateBuild\DTO.deps.json
+C:\Users\ASUS\AppData\Local\Temp\KtxStudentDuplicateBuild\DTO.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxStudentDuplicateBuild\DTO.pdb
+C:\Users\ASUS\AppData\Local\Temp\KtxRoomDuplicateBuild\DTO.deps.json
+C:\Users\ASUS\AppData\Local\Temp\KtxRoomDuplicateBuild\DTO.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxRoomDuplicateBuild\DTO.pdb
+D:\.NET\KTXBuild\DTO.deps.json
+D:\.NET\KTXBuild\DTO.dll
+D:\.NET\KTXBuild\DTO.pdb

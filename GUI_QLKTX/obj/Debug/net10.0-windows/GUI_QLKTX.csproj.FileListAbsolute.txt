@@ -1,0 +1,162 @@
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\GUI_QLKTX.deps.json
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\GUI_QLKTX.runtimeconfig.json
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\GUI_QLKTX.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\GUI_QLKTX.pdb
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.Bcl.Cryptography.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\System.Data.SqlClient.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\System.Threading.RateLimiting.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\runtimes\win-arm64\native\sni.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\runtimes\win-x64\native\sni.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\runtimes\win-x86\native\sni.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\BUS.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\DAL.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\DTO.dll
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\BUS.pdb
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\DTO.pdb
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\DAL.pdb
+D:\.NET\GUI_QLKTX\obj\Debug\net10.0-windows\GUI_QLKTX.csproj.AssemblyReference.cache
+D:\.NET\GUI_QLKTX\obj\Debug\net10.0-windows\GUI_QLKTX.GeneratedMSBuildEditorConfig.editorconfig
+D:\.NET\GUI_QLKTX\obj\Debug\net10.0-windows\GUI_QLKTX.AssemblyInfoInputs.cache
+D:\.NET\GUI_QLKTX\obj\Debug\net10.0-windows\GUI_QLKTX.AssemblyInfo.cs
+D:\.NET\GUI_QLKTX\obj\Debug\net10.0-windows\GUI_QLKTX.csproj.CoreCompileInputs.cache
+D:\.NET\GUI_QLKTX\obj\Debug\net10.0-windows\GUI_QLKTX.csproj.Up2Date
+D:\.NET\GUI_QLKTX\obj\Debug\net10.0-windows\GUI_QLKTX.dll
+D:\.NET\GUI_QLKTX\obj\Debug\net10.0-windows\refint\GUI_QLKTX.dll
+D:\.NET\GUI_QLKTX\obj\Debug\net10.0-windows\GUI_QLKTX.pdb
+D:\.NET\GUI_QLKTX\obj\Debug\net10.0-windows\GUI_QLKTX.genruntimeconfig.cache
+D:\.NET\GUI_QLKTX\obj\Debug\net10.0-windows\ref\GUI_QLKTX.dll
+D:\.NET\build-check\GUI_QLKTX.deps.json
+D:\.NET\build-check\GUI_QLKTX.runtimeconfig.json
+D:\.NET\build-check\GUI_QLKTX.dll
+D:\.NET\build-check\GUI_QLKTX.pdb
+D:\.NET\GUI_QLKTX\bin\Debug\net10.0-windows\GUI_QLKTX.exe
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\GUI_QLKTX.exe
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\GUI_QLKTX.deps.json
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\GUI_QLKTX.runtimeconfig.json
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\GUI_QLKTX.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\GUI_QLKTX.pdb
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.Bcl.Cryptography.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.Extensions.Options.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\Microsoft.SqlServer.Server.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\System.Data.SqlClient.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\System.Threading.RateLimiting.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\runtimes\win-arm64\native\sni.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\runtimes\win-x64\native\sni.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\runtimes\win-x86\native\sni.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\runtimes\unix\lib\net8.0\System.Data.SqlClient.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\runtimes\win\lib\net8.0\System.Data.SqlClient.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\BUS.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\DAL.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\DTO.dll
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\BUS.pdb
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\DTO.pdb
+D:\Quản lý KTX\GUI_QLKTX\bin\Debug\net10.0-windows\DAL.pdb
+D:\Quản lý KTX\GUI_QLKTX\obj\Debug\net10.0-windows\GUI_QLKTX.csproj.AssemblyReference.cache
+D:\Quản lý KTX\GUI_QLKTX\obj\Debug\net10.0-windows\GUI_QLKTX.GeneratedMSBuildEditorConfig.editorconfig
+D:\Quản lý KTX\GUI_QLKTX\obj\Debug\net10.0-windows\GUI_QLKTX.AssemblyInfoInputs.cache
+D:\Quản lý KTX\GUI_QLKTX\obj\Debug\net10.0-windows\GUI_QLKTX.AssemblyInfo.cs
+D:\Quản lý KTX\GUI_QLKTX\obj\Debug\net10.0-windows\GUI_QLKTX.csproj.CoreCompileInputs.cache
+D:\Quản lý KTX\GUI_QLKTX\obj\Debug\net10.0-windows\GUI_QLKTX.csproj.Up2Date
+D:\Quản lý KTX\GUI_QLKTX\obj\Debug\net10.0-windows\GUI_QLKTX.dll
+D:\Quản lý KTX\GUI_QLKTX\obj\Debug\net10.0-windows\refint\GUI_QLKTX.dll
+D:\Quản lý KTX\GUI_QLKTX\obj\Debug\net10.0-windows\GUI_QLKTX.pdb
+D:\Quản lý KTX\GUI_QLKTX\obj\Debug\net10.0-windows\GUI_QLKTX.genruntimeconfig.cache
+D:\Quản lý KTX\GUI_QLKTX\obj\Debug\net10.0-windows\ref\GUI_QLKTX.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxPriceBuild\GUI_QLKTX.deps.json
+C:\Users\ASUS\AppData\Local\Temp\KtxPriceBuild\GUI_QLKTX.runtimeconfig.json
+C:\Users\ASUS\AppData\Local\Temp\KtxPriceBuild\GUI_QLKTX.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxPriceBuild\GUI_QLKTX.pdb
+C:\Users\ASUS\AppData\Local\Temp\KtxInvoiceBuild\GUI_QLKTX.deps.json
+C:\Users\ASUS\AppData\Local\Temp\KtxInvoiceBuild\GUI_QLKTX.runtimeconfig.json
+C:\Users\ASUS\AppData\Local\Temp\KtxInvoiceBuild\GUI_QLKTX.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxInvoiceBuild\GUI_QLKTX.pdb
+C:\Users\ASUS\AppData\Local\Temp\KtxInvoiceLayoutBuild\GUI_QLKTX.deps.json
+C:\Users\ASUS\AppData\Local\Temp\KtxInvoiceLayoutBuild\GUI_QLKTX.runtimeconfig.json
+C:\Users\ASUS\AppData\Local\Temp\KtxInvoiceLayoutBuild\GUI_QLKTX.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxInvoiceLayoutBuild\GUI_QLKTX.pdb
+C:\Users\ASUS\AppData\Local\Temp\KtxRegistrationLayoutBuild\GUI_QLKTX.deps.json
+C:\Users\ASUS\AppData\Local\Temp\KtxRegistrationLayoutBuild\GUI_QLKTX.runtimeconfig.json
+C:\Users\ASUS\AppData\Local\Temp\KtxRegistrationLayoutBuild\GUI_QLKTX.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxRegistrationLayoutBuild\GUI_QLKTX.pdb
+C:\Users\ASUS\AppData\Local\Temp\KtxStudentDuplicateBuild\GUI_QLKTX.deps.json
+C:\Users\ASUS\AppData\Local\Temp\KtxStudentDuplicateBuild\GUI_QLKTX.runtimeconfig.json
+C:\Users\ASUS\AppData\Local\Temp\KtxStudentDuplicateBuild\GUI_QLKTX.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxStudentDuplicateBuild\GUI_QLKTX.pdb
+C:\Users\ASUS\AppData\Local\Temp\KtxRoomDuplicateBuild\GUI_QLKTX.deps.json
+C:\Users\ASUS\AppData\Local\Temp\KtxRoomDuplicateBuild\GUI_QLKTX.runtimeconfig.json
+C:\Users\ASUS\AppData\Local\Temp\KtxRoomDuplicateBuild\GUI_QLKTX.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxRoomDuplicateBuild\GUI_QLKTX.pdb
+D:\.NET\KTXBuild\GUI_QLKTX.deps.json
+D:\.NET\KTXBuild\GUI_QLKTX.runtimeconfig.json
+D:\.NET\KTXBuild\GUI_QLKTX.dll
+D:\.NET\KTXBuild\GUI_QLKTX.pdb

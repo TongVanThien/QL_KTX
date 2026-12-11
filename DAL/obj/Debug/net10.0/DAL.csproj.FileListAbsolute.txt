@@ -1,0 +1,54 @@
+D:\.NET\DAL\bin\Debug\net10.0\DAL.deps.json
+D:\.NET\DAL\bin\Debug\net10.0\DAL.dll
+D:\.NET\DAL\bin\Debug\net10.0\DAL.pdb
+D:\.NET\DAL\bin\Debug\net10.0\DTO.dll
+D:\.NET\DAL\bin\Debug\net10.0\DTO.pdb
+D:\.NET\DAL\obj\Debug\net10.0\DAL.csproj.AssemblyReference.cache
+D:\.NET\DAL\obj\Debug\net10.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\.NET\DAL\obj\Debug\net10.0\DAL.AssemblyInfoInputs.cache
+D:\.NET\DAL\obj\Debug\net10.0\DAL.AssemblyInfo.cs
+D:\.NET\DAL\obj\Debug\net10.0\DAL.csproj.CoreCompileInputs.cache
+D:\.NET\DAL\obj\Debug\net10.0\DAL.csproj.Up2Date
+D:\.NET\DAL\obj\Debug\net10.0\DAL.dll
+D:\.NET\DAL\obj\Debug\net10.0\refint\DAL.dll
+D:\.NET\DAL\obj\Debug\net10.0\DAL.pdb
+D:\.NET\DAL\obj\Debug\net10.0\ref\DAL.dll
+D:\.NET\build-check\DAL.deps.json
+D:\.NET\build-check\DAL.dll
+D:\.NET\build-check\DAL.pdb
+D:\Quản lý KTX\DAL\bin\Debug\net10.0\DAL.deps.json
+D:\Quản lý KTX\DAL\bin\Debug\net10.0\DAL.dll
+D:\Quản lý KTX\DAL\bin\Debug\net10.0\DAL.pdb
+D:\Quản lý KTX\DAL\bin\Debug\net10.0\DTO.dll
+D:\Quản lý KTX\DAL\bin\Debug\net10.0\DTO.pdb
+D:\Quản lý KTX\DAL\obj\Debug\net10.0\DAL.csproj.AssemblyReference.cache
+D:\Quản lý KTX\DAL\obj\Debug\net10.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Quản lý KTX\DAL\obj\Debug\net10.0\DAL.AssemblyInfoInputs.cache
+D:\Quản lý KTX\DAL\obj\Debug\net10.0\DAL.AssemblyInfo.cs
+D:\Quản lý KTX\DAL\obj\Debug\net10.0\DAL.csproj.CoreCompileInputs.cache
+D:\Quản lý KTX\DAL\obj\Debug\net10.0\DAL.csproj.Up2Date
+D:\Quản lý KTX\DAL\obj\Debug\net10.0\DAL.dll
+D:\Quản lý KTX\DAL\obj\Debug\net10.0\refint\DAL.dll
+D:\Quản lý KTX\DAL\obj\Debug\net10.0\DAL.pdb
+D:\Quản lý KTX\DAL\obj\Debug\net10.0\ref\DAL.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxPriceBuild\DAL.deps.json
+C:\Users\ASUS\AppData\Local\Temp\KtxPriceBuild\DAL.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxPriceBuild\DAL.pdb
+C:\Users\ASUS\AppData\Local\Temp\KtxInvoiceBuild\DAL.deps.json
+C:\Users\ASUS\AppData\Local\Temp\KtxInvoiceBuild\DAL.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxInvoiceBuild\DAL.pdb
+C:\Users\ASUS\AppData\Local\Temp\KtxInvoiceLayoutBuild\DAL.deps.json
+C:\Users\ASUS\AppData\Local\Temp\KtxInvoiceLayoutBuild\DAL.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxInvoiceLayoutBuild\DAL.pdb
+C:\Users\ASUS\AppData\Local\Temp\KtxRegistrationLayoutBuild\DAL.deps.json
+C:\Users\ASUS\AppData\Local\Temp\KtxRegistrationLayoutBuild\DAL.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxRegistrationLayoutBuild\DAL.pdb
+C:\Users\ASUS\AppData\Local\Temp\KtxStudentDuplicateBuild\DAL.deps.json
+C:\Users\ASUS\AppData\Local\Temp\KtxStudentDuplicateBuild\DAL.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxStudentDuplicateBuild\DAL.pdb
+C:\Users\ASUS\AppData\Local\Temp\KtxRoomDuplicateBuild\DAL.deps.json
+C:\Users\ASUS\AppData\Local\Temp\KtxRoomDuplicateBuild\DAL.dll
+C:\Users\ASUS\AppData\Local\Temp\KtxRoomDuplicateBuild\DAL.pdb
+D:\.NET\KTXBuild\DAL.deps.json
+D:\.NET\KTXBuild\DAL.dll
+D:\.NET\KTXBuild\DAL.pdb
